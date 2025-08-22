@@ -1,0 +1,84 @@
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background: #f4f6fb;
+            color: #222;
+        }
+        header {
+            background: #2d6cdf;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background: #224a9c;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 10px 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 30px;
+        }
+        h2 {
+            color: #2d6cdf;
+        }
+        .courses {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .course-card {
+            background: #f0f4ff;
+            border-radius: 6px;
+            padding: 20px;
+            flex: 1 1 250px;
+            min-width: 220px;
+            box-shadow: 0 1px 4px rgba(44,108,223,0.07);
+            margin-bottom: 20px;
+        }
+        .course-card h3 {
+            margin-top: 0;
+        }
+        .enroll-btn {
+            background: #2d6cdf;
+            color: #fff;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.2s;
+        }
+        .enroll-btn:hover {
+            background: #224a9c;
+        }
+        footer {
+            text-align: center;
+            padding: 18px 0;
+            background: #2d6cdf;
+            color: #fff;
+            margin-top: 40px;
+        }
+        @media (max-width: 700px) {
+            .courses {
+                flex-direction: column;
+            }
+            .container {
+                padding: 15px;
+            }
+        }
